@@ -1,0 +1,8 @@
+C:\c# programok\DZ-Gokart2\obj\Debug\DZ-Gokart2.csproj.AssemblyReference.cache
+C:\c# programok\DZ-Gokart2\obj\Debug\DZ-Gokart2.csproj.CoreCompileInputs.cache
+C:\c# programok\DZ-Gokart2\bin\Debug\DZ-Gokart2.exe.config
+C:\c# programok\DZ-Gokart2\bin\Debug\DZ-Gokart2.exe
+C:\c# programok\DZ-Gokart2\bin\Debug\DZ-Gokart2.pdb
+C:\c# programok\DZ-Gokart2\obj\Debug\DZ-Gokart2.exe
+C:\c# programok\DZ-Gokart2\obj\Debug\DZ-Gokart2.pdb
+C:\c# programok\DZ-Gokart2\obj\Debug\DZ-Gokart2.exe.config
